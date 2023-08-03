@@ -7,7 +7,7 @@ Event nodes are red on top, and will always have an output Execution Line (in wh
 
 ![image](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/assets/33642481/7a6f9225-b2e2-4763-9925-b1b580299b02)
 
-The two default event nodes featured on every object are the **Tick** Event and the **Begin Play** event. The BeginPlay node is triggered when the player enters a level, or when a designer hits the green play button; the Tick node is triggered on every single frame before it's rendered.
+The two default event nodes featured on every object are the **Tick** Event and the **Begin Play** event. The BeginPlay node is triggered when the player enters a level, or when a designer hits the green play button; the Tick node is triggered on every single frame before that frame is rendered.
 
 ![image](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/assets/33642481/a6fc863b-c5b3-4890-9fc8-35e1b145188b)
 
