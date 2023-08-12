@@ -1,0 +1,25 @@
+A lot of this information comes from the experience of developing and releasing On Your Hands which is made in the Unreal Engine. Some of this information is for general knowledge but mostly *only* applies to Unreal Engine (5.0+)
+## Some notes
+* Given Unreal Engine is a very capable and heavy engine, optimization is a must even when creating a small scale or low poly game.
+* Generally, you will experience a GPU bottleneck before any other kind and it is easily to detect with standard means (Task Manager, Frame rate drops etc.)
+* Despite this though, when *diagnosing* a performance bottleneck in engine you need to consider the engine's own performance overheard that adds to your game's own performance.
+* For the most accurate assessment of performance you want to package and run the locally installed executable for the game.
+***
+## General First Steps For Diagnosing Performance
+### Commands
+Unreal Engine has very useful commands for finding performance issues. The majority are under the `stat` command tree. 
+Invoke the console with ` key and use one or a combination of these commands:
+* `stat fps` - Shows a general fps counter with frame times in the top right corner *Additional note: Frame times only appear in engine or in a development/debug version of your game.*
+* `stat unit` - Shows a list of a couple very important stats in the top right
+
+    * `Frame` is the the amount of time a current frame lasts (Equivalent to frame time number in the fps command) 
+    * `Game` is the time it takes for the game code to run (CPU bottleneck)
+    * `Draw` is the amount of time the *CPU* takes to do any rendering tasks in this frame.
+    * `GPU` is the amount of time the GPU took to do it's rendering tasks in this frame.
+    * `RHIT` is the time the rendering interface (DirectX/Vulkan/OpenGL) takes to render, this should usually be close but slightly higher than your GPU time. If it is significantly higher than GPU, focus on reducing this number first.
+    * `DynRes` simply displays whether Dynamic Resolution is supported and if it is, what the current resolution is scaled to.
+    * `Draws` reads out the amount of things that the renderer is currently drawing out, this can be stuff offscreen as well if applied.
+    * `Prims` is the number of triangles being drawn.
+
+* `stat unitgraph` - Same as stat unit but also displays a graph of these values in the bottom left.
+* `stat gpu`- Shows a lot of stats related to what is taxing the GPU, extremely useful when GPU bottlenecked. *Remember: anything related to `Slate` or `SlateUI` is related to the engine's interface, these values do not exist in an actual development packaged build and this command will overall be more accurate outside of the engine.*
