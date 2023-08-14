@@ -25,5 +25,5 @@ Invoke the console with ` key and use one or a combination of these commands:
     * `Draws` reads out the amount of things that the renderer is currently drawing out, this can be stuff offscreen as well if applied.
     * `Prims` is the number of triangles being drawn.
 
-* `stat unitgraph` - Same as stat unit but also displays a graph of these values in the bottom left.
+* `stat unitgraph` - Same as stat unit but additionally displays a graph for these values in the bottom left.
 * `stat gpu`- Shows a lot of stats related to what is taxing the GPU, extremely useful when GPU bottlenecked. *Remember: anything related to `Slate` or `SlateUI` is related to the engine's interface, these values do not exist in an actual development packaged build and this command will overall be more accurate outside of the engine.*
