@@ -17,12 +17,12 @@ Invoke the console with ` key and use one or a combination of these commands:
 * `stat unit` - Shows a list of a couple very important stats in the top right
 
     * `Frame` is the the amount of time a current frame lasts (Equivalent to frame time number in the fps command) 
-    * `Game` is the time it takes for the game code to run (CPU bottleneck)
+    * `Game` is the time it takes for the game code to run (CPU bound)
     * `Draw` is the amount of time the *CPU* takes to do any rendering tasks in this frame.
     * `GPU` is the amount of time the GPU took to do it's rendering tasks in this frame.
     * `RHIT` is the time the rendering interface (DirectX/Vulkan/OpenGL) takes to render, this should usually be close but slightly higher than your GPU time. If it is significantly higher than GPU, focus on reducing this number first.
     * `DynRes` simply displays whether Dynamic Resolution is supported and if it is, what the current resolution is scaled to.
-    * `Draws` reads out the amount of things that the renderer is currently drawing out, this can be stuff offscreen as well if applied.
+    * `Draws` reads out the amount of things that the renderer is currently drawing out, this can be stuff offscreen as well when applicable.
     * `Prims` is the number of triangles being drawn.
 
 * `stat unitgraph` - Same as stat unit but additionally displays a graph for these values in the bottom left.
