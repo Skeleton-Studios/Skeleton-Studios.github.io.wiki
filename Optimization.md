@@ -4,6 +4,7 @@ A lot of this information comes from the experience of developing and releasing 
 * Generally, you will experience a GPU bottleneck before any other kind and it is easily to detect with standard means (Task Manager, Frame rate drops etc.)
 * Despite this though, when *diagnosing* a performance bottleneck in engine you need to consider the engine's own performance overheard that adds to your game's own performance.
 * For the most accurate assessment of performance you want to package and run the locally installed executable for the game.
+* Image upscaling or frame enhancement technology like AMD's FSR Or Nvidia's DLSS is **NOT** a replacement for optimization, even if your game includes this technology it should not be a solution for bad performance it should be an additional feature.
 * Certain units of measurements and terminology will be often used and it is important that they are understood. 
     * Frame time - A more precise measurement of a game's "speed" or performance. The lower the number, the faster the game is running. For example, a game will either be running at 60fps or 30fps. A single frame in a 60fps game will occur every 16.6ms. A single frame in a 30 fps game will occur every 33.3ms. (Double that of a 60fps frame, just like 30 is half of 60)
     * Bottleneck - When a game's performance is limited by a certain computer component, acting as the weakest link. Just like the neck of a bottle slows down the flow of water, the slowest component will slow down the performance of the game.
