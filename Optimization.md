@@ -14,7 +14,7 @@ A lot of this information comes from the experience of developing and releasing 
 ### Commands
 Unreal Engine has very useful commands for finding performance issues. The majority are under the `stat` command tree. 
 Invoke the console with ` key and use one or a combination of these commands:
-* `stat fps` - Shows a general fps counter with frame times in the top right corner *Additional note: Frame times only appear in engine or in a development/debug version of your game.*
+* `stat fps` - Shows a general fps counter with frame times in the top right corner *Additional note: Frame times only appear in engine or in a development/debug version of your game.* This can also be toggled on simply by selecting the `Show FPS` toggle in the viewport options window.  
 * `stat unit` - Shows a list of a couple very important stats in the top right
 
     * `Frame` is the the amount of time a current frame lasts (Equivalent to frame time number in the fps command) 
@@ -26,5 +26,8 @@ Invoke the console with ` key and use one or a combination of these commands:
     * `Draws` reads out the amount of things that the renderer is currently drawing out, this can be stuff offscreen as well when applicable.
     * `Prims` is the number of triangles being drawn.
 
-* `stat unitgraph` - Same as stat unit but additionally displays a graph for these values in the bottom left.
+* `stat unitmax` - Same as unit but also shows the maximum value of the units on the right. *Also includes measurements for Memory and VirtualMemory.*
+* `stat unitgraph / stat unittime` - Same as stat unit but additionally displays a graph for these values in the bottom left.
 * `stat gpu`- Shows a lot of stats related to what is taxing the GPU, extremely useful when GPU bottlenecked. *Remember: anything related to `Slate` or `SlateUI` is related to the engine's interface, these values do not exist in an actual development packaged build and this command will overall be more accurate outside of the engine.*
+* `stat drawcount` - Shows detailed information of all the things the engine is drawing on screen. Most of the information will also appear on the `gpu` graph but still useful nonetheless.
+* `stat hitches` - Shows a scrolling number on the right side of the viewport of how long a lagspike or hitch was when they happen. The number is color coded based on the intensity (length) of the hitch.tw
