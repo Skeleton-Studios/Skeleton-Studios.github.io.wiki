@@ -4,23 +4,13 @@ The following is a tutorial that covers the basics of writing Blueprint code in 
 
 The following fundamental concepts are important to remember and understand:
 
-**Objects** - In Object Oriented Programming (such as in Unreal), code is defined by Objects, (also referred to as Classes). Objects are repeatable units made up of two parts; variables (and 'components', in this context), and functions (and 'Events', in this context). For example, a 'Television' object may contain a float that tracks its price, a pair of integers that track its screen resolution, and a boolean that tracks whether the television is on or off. It might also contain a function that walks through all the steps the TV takes to turn on, or a function that changes which input channel it reads information from, or even its brightness.
+**Objects** - In Object Oriented Programming (such as in Unreal), code is defined by Objects, (also referred to as Classes). Objects are repeatable units made up of two parts; variables (and 'components', in this context), and functions (and 'Events', in this context). For example, a 'Player' object may contain an integer to track their health, a float to track their power level, and a boolean to track whether the player is crouching or not. It may also contain a function for taking damage, for attacking, and for entering/exiting the crouch state.
 
 ### Anatomy of a Blueprint Node
 
 ![image](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/assets/33642481/d4f7189e-d073-487a-941a-858266c7c4d5)
 
 This is a generic blueprint node; these can be spawned in by **Pressing the Right Mouse Button** while on the Event Graph. You can either type in the name of the function you're looking for, or search within the dropdowns. On the left in red, you see the **input side;** this is where you want to pass in the information that helps the code perform its function. To go back to our television example, the input side of the 'ChangeBrightness' function might ask for a float, telling the TV what brightness value we want it to be changed to. On the right in orange, is the **output side**, where our function gives us any information we might need to work with. 
-
-Now, assume we are writing the "TurnOn" function for our Television. Also assume that our Television has three separate components; a light to indicate the TV is on, a screen, and a frame. The first thing I want to do with our TurnOn function is make the indicator light glow. To do this, I can't just right click and begin typing out a node, because the one I want won't show up. I am not performing an action on the Television Actor, but a specific component of that actor; therefore, I need to grab a specific reference to that component. To do so, I can click and drag from the components tab on the left onto the event graph, where a reference will automatically be spawned.
-
-![image](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/assets/33642481/80aff602-d195-4840-a2de-dbbdfaa7bfaf)
-
-Then, from this specific references, I can drag out from the input pin into empty space. 
-
-![image](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/assets/33642481/69cc9a10-132c-4b0a-bc2b-a85edb83baaf)
-
-Now Unreal will understand that I want to execute code on this specific component, and give me functions to match, such as one to change the material of the light to one that glows. You will notice that nodes created this way will have a pin called "Target" that corresponds. When you see a "Target" pin on a node, that means the function needs to be performed on an object or component of that type. 
 
 ### Events
 Most code you write will start with an Event. Think of events like things that happen to a class; for example, in the **Event** I tap you on the shoulder, you might respond by turning your head and asking me what I want. You might respond by grabbing my hand forcefully and angrily. You might respond by telling me to go away. Me tapping you on the shoulder triggered the event call; your response can be defined by the code that follows the event. 
@@ -50,5 +40,13 @@ Blueprint code defines execution a bit differently; Starting from whatever event
 
 In order to understand the code run on a function, you can follow that white line and read each node that goes along its path. When writing code, you want the next task to be hooked up to the last one in sequence. Most nodes (besides event based ones) will feature an execution pin on the input side, as well as the output side.
 
+Now, assume we are writing the "Crouch" function for our player. Player classes typically have several components; the camera we look through, a body mesh, and a collision capsule. The first thing I want to do with our Crouch function is make the player's body play a crouching animation. To do this, I can't just right click and begin typing out a node, because the one I want won't show up. I am not performing an action on the actor itself, but a specific component of that actor; therefore, I need to grab a ## reference to that component. To do so, I can click and drag from the components tab on the left onto the event graph, where a reference will automatically be spawned.
 
+![image](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/assets/33642481/a0864610-9138-45e7-87cc-45805f9c6e5b)
+
+Then, from this specific reference, I can drag out from the input pin into empty space. 
+
+![image](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/assets/33642481/69cc9a10-132c-4b0a-bc2b-a85edb83baaf)
+
+Now Unreal will understand that I want to execute code on this specific component, and give me functions to match, such as one to change the animation. You will notice that nodes created this way will have a pin called "Target" that corresponds. When you see a "Target" pin on a node, that means the function needs to be performed on an object or component of that type. 
 
