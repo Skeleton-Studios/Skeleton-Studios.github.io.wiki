@@ -4,7 +4,7 @@ The following is a tutorial that covers the basics of writing Blueprint code in 
 
 The following fundamental concepts are important to remember and understand:
 
-**Objects** - In Object Oriented Programming (such as in Unreal), code is defined by Objects, (also referred to as Classes). Objects are repeatable units made up of two parts; variables(and 'components', in this context), and functions (and 'Events', in this context). For example, a 'Television' object may contain a float that tracks its price, a pair of integers that track its screen resolution, and a boolean that tracks whether the television is on or off. It might also contain a function that walks through all the steps the TV takes to turn on, or a function that changes which input channel it reads information from, or even its brightness.
+**Objects** - In Object Oriented Programming (such as in Unreal), code is defined by Objects, (also referred to as Classes). Objects are repeatable units made up of two parts; variables (and 'components', in this context), and functions (and 'Events', in this context). For example, a 'Television' object may contain a float that tracks its price, a pair of integers that track its screen resolution, and a boolean that tracks whether the television is on or off. It might also contain a function that walks through all the steps the TV takes to turn on, or a function that changes which input channel it reads information from, or even its brightness.
 
 ### Anatomy of a Blueprint Node
 
