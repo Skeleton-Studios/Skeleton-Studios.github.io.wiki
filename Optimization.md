@@ -30,4 +30,14 @@ Invoke the console with ` key and use one or a combination of these commands:
 * `stat unitgraph / stat unittime` - Same as stat unit but additionally displays a graph for these values in the bottom left.
 * `stat gpu`- Shows a lot of stats related to what is taxing the GPU, extremely useful when GPU bottlenecked. *Remember: anything related to `Slate` or `SlateUI` is related to the engine's interface, these values do not exist in an actual development packaged build and this command will overall be more accurate outside of the engine.*
 * `stat drawcount` - Shows detailed information of all the things the engine is drawing on screen. Most of the information will also appear on the `gpu` graph but still useful nonetheless.
-* `stat hitches` - Shows a scrolling number on the right side of the viewport of how long a lagspike or hitch was when they happen. The number is color coded based on the intensity (length) of the hitch.tw
+* `stat hitches` - Shows a scrolling number on the right side of the viewport of how long a lagspike or hitch was when they happen. The number is color coded based on the intensity (length) of the hitch.
+***
+## Solutions
+### The Easy
+If your project does not utilize certain features you can turn them off entirely, giving you a practically free boost to performance. Common things we disabled in our projects included things like:
+* [Ambient Occlusion](https://docs.unrealengine.com/5.0/en-US/distance-field-ambient-occlusion-in-unreal-engine/)
+* [Ray Tracing](https://docs.unrealengine.com/5.0/en-US/hardware-ray-tracing-in-unreal-engine/)
+* [Anti-Aliasing](https://docs.unrealengine.com/5.1/en-US/anti-aliasing-and-upscaling-in-unreal-engine/)
+* [Dynamic Resolution](https://docs.unrealengine.com/5.1/en-US/dynamic-resolution-in-unreal-engine/) (While this is a performance improving feature, we chose not to enable it because dynamic resolution does not play well with low-poly games.)
+
+Utilizing the [Distance Culling Volume](https://docs.unrealengine.com/4.27/en-US/RenderingAndGraphics/VisibilityCulling/CullDistanceVolume/) or something similar to our [Culling Volumes](https://github.com/Skeleton-Studios/On-Your-Hands/tree/858071fde0b844adccff5c3d93fa998cceb84e31/Content/Objects/Optimization) can be a quick way to fix up cluttering of objects or help prevent unnecessary lights or shadows being rendered until they are needed. *Despite Unreal Engine using View Frustum culling, lights will very often continue being rendered when occluded or not in the camera's view, lowering performance. The Render Culling Volume specifically allows you to cull any nefarious lights that shouldn't be rendered at your discretion.* 
