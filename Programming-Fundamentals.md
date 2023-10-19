@@ -1,7 +1,5 @@
 The following is a tutorial that covers the basics of writing Blueprint code in the Unreal Engine.
 
-# Programming Fundamentals
-
 The following fundamental concepts are important to remember and understand:
 
 ### Objects 
