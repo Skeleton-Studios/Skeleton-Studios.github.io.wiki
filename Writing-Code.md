@@ -1,4 +1,4 @@
-For a detail of some prerequisite concepts you should understand before trying to read this article, see (Programming Fundamentals)[https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Programming-Fundamentals].
+For a detail of some prerequisite concepts you should understand before trying to read this article, see [Programming Fundamentals](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Programming-Fundamentals).
 __
 ### Events
 Most code you write will start with an Event. Think of events like things that happen to a class; for example, in the **Event** I tap you on the shoulder, you might respond by turning your head and asking me what I want. You might respond by grabbing my hand forcefully and angrily. You might respond by telling me to go away. Me tapping you on the shoulder triggered the event call; your response can be defined by the code that follows the event. 
