@@ -19,16 +19,16 @@ In yellow is the Details panel. When the actor itself is selected (remember, thi
 # THE EVENT GRAPH
 ![image](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/assets/33642481/0fa822e0-4aad-41c8-b23c-294253f4fc53)
 
-Highlighted in red is the blueprint space. Here is where the majority of your code, particularly your [Event](PUT URL HERE)-based code will be written. **Holding The Right Mouse Button** and **Moving the Mouse** will pan the graph; **Holding The Left Mouse Button** and **Moving the Mouse** will box select code; and pressing **Ctrl+F** will spawn the search dialogue. These are simply useful for navigation. For writing code, see [Writing Code](PUT URL HERE).
+Highlighted in red is the blueprint space. Here is where the majority of your code, particularly your [Event](PUT URL HERE)-based code will be written. **Holding The Right Mouse Button** and **Moving the Mouse** will pan the graph; **Holding The Left Mouse Button** and **Moving the Mouse** will box select code; and pressing **Ctrl+F** will spawn the search dialogue. These are simply useful for navigation. For writing code, see [Writing Code](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Writing-Code).
 
 
 Highlighted in orange is the graph outliner. Here, you can create other graphs for purposes of organization. A new graph is essentially just a new canvas to put code on; it's purely cosmetic, but it's good to use for the sake of organization, readability, and engine performance. Expanding the dropdown next to each graph will display a list of every event on that graph. Clicking on that event will quickly jump to it. This is good to reference *what* events are in a class, and see the event definition without having to move through the blueprint. 
 
 Highlighted in yellow are the Function and Macro tabs. On these tabs you'll find the functions and macros defined for the class. Clicking on anything in this list will open a separate tab and bring you to the definition. An understanding of the difference can be found in [Functions vs Events vs Macros](PUT URL HERE).
 
-Highlighted in green is the Variables Tab. Here, you'll see a list of default (and possibly custom) categories that certain variables are assigned to, as well as any loose variables. In purple is the variable's type, and in pink is whether the variable is instance editable, which tells you whether that variable is something a level designer can modify when placing the actor in world. More information on variables and their manipulation can be found in [Writing Code](PUT URL HERE).
+Highlighted in green is the Variables Tab. Here, you'll see a list of default (and possibly custom) categories that certain variables are assigned to, as well as any loose variables. In purple is the variable's type, and in pink is whether the variable is instance editable, which tells you whether that variable is something a level designer can modify when placing the actor in world. More information on variables and their manipulation can be found in [Writing Code](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Writing-Code).
 
-Highlighted in (Light) blue is the Event Dispatchers tab. Here, event dispatchers can be created and viewed. More information on them can be found in [Writing Code](PUT URL HERE) and [Interfaces, Casting, Blueprint-to-Blueprint communication](PUT URL HERE).
+Highlighted in (Light) blue is the Event Dispatchers tab. Here, event dispatchers can be created and viewed. More information on them can be found in [Writing Code](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Writing-Code) and [Interfaces, Casting, Blueprint-to-Blueprint communication](PUT URL HERE).
 
 Lastly, in indigo is the "compile" button, which causes the engine to check for (some) errors and process your code. 
 
