@@ -45,3 +45,15 @@ Utilizing the [Distance Culling Volume](https://docs.unrealengine.com/4.27/en-US
 You can also manually adjust when a light culls using the `Max Draw Distance` setting. The higher the number, the farther away the light will stop rendering. The `Max Distance Fade Range` value will made the light start to fade out at a certain distance instead of just disappearing. 
 
 When creating materials we also typically remove the [Specular](https://docs.unrealengine.com/4.27/en-US/Resources/ContentExamples/MaterialNodes/1_3/) on the material since we typically don't utilize reflections in our games.
+
+### LODs
+
+LODs or Level Of Detail are a modification done to a static mesh in Unreal that aim to preserve the visual quality when the player is close to the object and will reduce the quality of the mesh when the player is far away. This is done by swapping in lower detailed models based on how much area of the screen the object is taking up. You can create LODs for a static mesh by into the Static Mesh Editor for said mesh and head to the *LOD Settings* section in the detail panel.
+
+![image](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/assets/90489575/8acee482-4618-405a-ab86-eba42644c192)
+
+Unreal has a feature that will create LODs for you. A lot of the time this can get the job done, especially for geometrically simple meshes. You can do this by increasing the number in the *Number of LODs* slider and hitting apply. After that you can preview said LOD in the Static Mesh Viewport by selecting the desired LOD value. LODs are a zero-based system, meaning that they start with 0 and increase from there. By default, LOD Auto will be the default option, simulating the real change in LODs based on distance. 
+
+[PICTURE OF THAT YEAH]
+
+If the LODs that Unreal provides are not sufficient or destroy your mesh *it happens.* Then you might need to utilize the other option to create LODs, creating them manually and importing them into Unreal. (Talk about blender and all that shibang and how to export it from blender and import into unreal I am so tiredddddddddddddddddddddd)
