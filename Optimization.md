@@ -8,7 +8,7 @@ A lot of this information comes from the experience of developing and releasing 
 * Certain units of measurements and terminology will be often used and it is important that they are understood. 
     * Frame time - A more precise measurement of a game's "speed" or performance. The lower the number, the faster the game is running. For example, a game will either be running at 60fps or 30fps. A single frame in a 60fps game will occur every 16.6ms. A single frame in a 30 fps game will occur every 33.3ms. (Double that of a 60fps frame, just like 30 is half of 60)
     * Bottleneck - When a game's performance is limited by a certain computer component, acting as the weakest link. Just like the neck of a bottle slows down the flow of water, the slowest component will slow down the performance of the game.
-    * VRAM - Similar to dedicated memory/RAM, VRAM is the memory specifically allocated to your GPU. Typically you will have less VRAM than standard RAM, rendering it a valuable resource to preserve along with the fact that exceeding the allocated amount of VRAM will eat into the system memory as it attempts to compensate. 
+    * VRAM - Similar to dedicated memory/RAM, VRAM is the memory specifically allocated to your GPU. Typically you will have less VRAM than standard RAM, rendering it a valuable resource to preserve along with the fact that exceeding the allocated amount of VRAM will eat into the system memory as it attempts to compensate. When VRAM is expended and things began being stored into the shared memory, there will be an EXTREME performance hit. Prevent this from happening as much as possible. Unreal will warn you once it happens on its own.
 ***
 ## General First Steps For Diagnosing Performance
 ### Commands
@@ -28,7 +28,7 @@ Invoke the console with ` key and use one or a combination of these commands:
 
 * `stat unitmax` - Same as unit but also shows the maximum value of the units on the right. *Also includes measurements for Memory and VirtualMemory.*
 * `stat unitgraph / stat unittime` - Same as stat unit but additionally displays a graph for these values in the bottom left.
-* `stat gpu`- Shows a lot of stats related to what is taxing the GPU, extremely useful when GPU bottlenecked. *Remember: anything related to `Slate` or `SlateUI` is related to the engine's interface, these values do not exist in an actual development packaged build and this command will overall be more accurate outside of the engine.*
+* `stat gpu`- Shows a lot of stats related to what is taxing the GPU, extremely useful when GPU bottlenecked. *Remember: anything related to `Slate` or `SlateUI` is related to the engine's interface, these values do not exist in an actual development packaged build and this command will overall be more accurate outside of the editor.*
 * `stat drawcount` - Shows detailed information of all the things the engine is drawing on screen. Most of the information will also appear on the `gpu` graph but still useful nonetheless.
 * `stat hitches` - Shows a scrolling number on the right side of the viewport of how long a lagspike or hitch was when they happen. The number is color coded based on the intensity (length) of the hitch.
 ***
@@ -44,7 +44,7 @@ Utilizing the [Distance Culling Volume](https://docs.unrealengine.com/4.27/en-US
 
 You can also manually adjust when a light culls using the `Max Draw Distance` setting. The higher the number, the farther away the light will stop rendering. The `Max Distance Fade Range` value will made the light start to fade out at a certain distance instead of just disappearing. 
 
-When creating materials we also typically remove the [Specular](https://docs.unrealengine.com/4.27/en-US/Resources/ContentExamples/MaterialNodes/1_3/) on the material since we typically don't utilize reflections in our games.
+When creating materials we also typically remove the [Specular](https://docs.unrealengine.com/4.27/en-US/Resources/ContentExamples/MaterialNodes/1_3/) on the material since we usually don't utilize reflections in our games.
 
 ### [LODs](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/LODs)
 Due to the large amount of info written on LODs, I stored the information into a [subpage](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/LODs). 
