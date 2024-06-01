@@ -4,7 +4,7 @@ The following fundamental concepts are important to remember and understand:
 
 ### Objects 
 
-In Object Oriented Programming (such as in Unreal), code is defined by Objects, (also referred to as Classes). Objects are repeatable units made up of two parts; variables (and 'components', in this context), and functions (and 'Events', in this context). For example, a 'Player' object may contain an integer to track their health, a float to track their power level, and a boolean to track whether the player is crouching or not. It may also contain a function for taking damage, for attacking, and for entering/exiting the crouch state.
+In Object Oriented Programming (such as in Unreal), code is defined by **Objects**, (also referred to as Classes). Objects are repeatable units made up of two parts; **variables** (and 'components', in this context), and **functions** (and 'Events', in this context). For example, a 'Player' object may contain an integer to track their health, a float to track their power level, and a boolean to track whether the player is crouching or not. It may also contain a function for taking damage, for attacking, and for entering/exiting the crouch state.
 
 ### Objects vs Actors
 
