@@ -34,4 +34,4 @@ An understanding of Blueprint nodes:
 
 ![image](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/assets/33642481/d4f7189e-d073-487a-941a-858266c7c4d5)
 
-This is a generic blueprint node. On the left in red, you see the **input side;** this is where you want to pass in the information that helps the code perform its function. To go back to our television example, the input side of the 'ChangeBrightness' function might ask for a float, telling the TV what brightness value we want it to be changed to. On the right in orange, is the **output side**, where our function gives us any information we might need to work with. 
+This is a generic blueprint node. On the left in red, you see the **input side;** this is where you want to pass in the information that helps the code perform its function. On the right in orange, is the **output side**, where our function gives us any information we might need to work with. 
