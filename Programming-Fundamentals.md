@@ -24,8 +24,6 @@ Our player class is an Actor, which means anything that may be done to an actor 
 
 In yellow, you can see that most nodes ask to specify a *Target*. All these nodes also have a pin that asks for a *Target* as an input. This means that the node needs to know *what* it's performing its intended action on, as an input. The SetMaterial node tells us that we're changing the material on a component, but we need to know which one, so we specify that via the target pin. 
 
-For a practical example of this, see *Application* further down. 
-
 # Nodes
 
 An understanding of Blueprint nodes:
