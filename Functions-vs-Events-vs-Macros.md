@@ -1,5 +1,7 @@
 In Blueprints, you will generally end up writing one of three different types of code, on order of frequency; Events, Functions, and Macros. These are defined on the page for [Writing Code](); this page serves to understand which one you should use and why.
 
+# A Quick word on Scope
+
 
 
 # When to prefer Events
@@ -10,4 +12,8 @@ Event code, as explained in its section, is primarily used in the _event_ that s
 
 # When to prefer Functions
 
-Function code has one major and very important advantage to Event code; function code _must_ complete its execution before code execution can continue. Specifically, this means that anything returned by the function must be returned before any code after it on the execution line will run. Obviously, this makes Race Condition significantly less likely to occur. 
+Function code has one major and very important advantage to Event code; function code _must_ complete its execution before code execution can continue. Specifically, this means that anything returned by the function must be returned before any code after it on the execution line will run. Obviously, this makes Race Condition significantly less likely to occur. Functions should be used whenever you _need_ a value to be calculated or a task to be performed before execution continues. For example, if a AI-controlled NPC is patrolling a series of points, you might want a function to figure out what the next point to go to is. This way, you can ensure this calculation is actually performed before you tell the AI to go to that next location.
+
+# On Macros
+
+Macros are, simply, a repeatable piece of event code. They function exactly like event code, and do not have a unique scope. 
