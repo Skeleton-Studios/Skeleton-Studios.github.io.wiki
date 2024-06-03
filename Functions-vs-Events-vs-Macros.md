@@ -15,3 +15,5 @@ Functions, unlike events and macros, have a separate, self-contained [scope](PUT
 # On Macros
 
 Macros are, simply, a repeatable piece of event code. They work exactly like event code, including allowing asynchronous calls (such as delays). Unlike functions, they can have many input/output execution pins, or none at all. They're best used if you have a small section of code you want to repeat in multiple places on your code. 
+
+While macros have their own separate tab in the My Blueprint section, it is important to understand that the difference between them and events is much, much smaller than the difference between macros and functions. 
