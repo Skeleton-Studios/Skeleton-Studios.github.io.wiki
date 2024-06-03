@@ -14,4 +14,4 @@ Functions, unlike events and macros, have a separate, self-contained [scope](PUT
 
 # On Macros
 
-Macros are, simply, a repeatable piece of event code. They function exactly like event code. Unlike functions, they can have many input/output execution pins, or none at all. They're best used if you have a small section of code you want to repeat in multiple places on your code. 
+Macros are, simply, a repeatable piece of event code. They work exactly like event code, including allowing Asynchronous calls (such as delays). Unlike functions, they can have many input/output execution pins, or none at all. They're best used if you have a small section of code you want to repeat in multiple places on your code. 
