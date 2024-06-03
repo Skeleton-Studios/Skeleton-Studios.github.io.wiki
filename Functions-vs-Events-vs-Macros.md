@@ -1,4 +1,4 @@
-In Blueprints, you will generally end up writing one of three different types of code, on order of frequency; Events, Functions, and Macros. These are defined on the page for [Writing Code](); this page serves to understand which one you should use and why.
+In Blueprints, you will generally end up writing one of three different types of code, in order of frequency; Events, Functions, and Macros. These are defined on the page for [Writing Code](); this page serves to understand which one you should use and why.
 
 # When to prefer Events
 
@@ -14,4 +14,4 @@ Functions, unlike events and macros, have a separate, self-contained [scope](PUT
 
 # On Macros
 
-Macros are, simply, a repeatable piece of event code. They work exactly like event code, including allowing Asynchronous calls (such as delays). Unlike functions, they can have many input/output execution pins, or none at all. They're best used if you have a small section of code you want to repeat in multiple places on your code. 
+Macros are, simply, a repeatable piece of event code. They work exactly like event code, including allowing asynchronous calls (such as delays). Unlike functions, they can have many input/output execution pins, or none at all. They're best used if you have a small section of code you want to repeat in multiple places on your code. 
