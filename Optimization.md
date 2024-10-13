@@ -54,6 +54,20 @@ A lot of the previous documentation was written post-mortem of me working on opt
 ![image](https://github.com/user-attachments/assets/ee3df168-1a58-43f5-82fa-f267ab5faef2)
 
 First off, Reflections. This is what they were set to by default. I know that we aren't going to be using any complicated reflections in our project so I set reflections to *None* and *Reflection Capture Resolution* to 0.
-Next, I went over some simple settings like disabling Motion Blur, Anti Aliasing, and TAA. I also disabled [Lumen](https://dev.epicgames.com/documentation/en-us/unreal-engine/lumen-global-illumination-and-reflections-in-unreal-engine) which is Unreal's advanced lighting solution utilizing Global Illumination. After that I went to the next major step which was packaging a Devlopment version of the prototype to benchmark and diagnose performance.
+Next, I went over some simple settings like disabling Motion Blur, Anti Aliasing, and TAA. I also disabled [Lumen](https://dev.epicgames.com/documentation/en-us/unreal-engine/lumen-global-illumination-and-reflections-in-unreal-engine) which is Unreal's advanced lighting solution utilizing Global Illumination. After that I went to the next major step which was packaging a Development version of the prototype to benchmark and diagnose performance.
 
 ![image](https://github.com/user-attachments/assets/e6622ba2-3f2c-47e7-88e2-76cf93fb3090)
+
+While running the packaged game I do some profiling with the previously mentioned `stat` commands. The framerate seems fine but the first thing I noticed on the GPU profiler is some entries for "ScreenSpace AO" which is fine I can disable this with a cvar, but there is also an entry for "LumenSceneLighting" and "LumenScreenProbeGather" while sightjacking specifically. 
+
+![image](https://github.com/user-attachments/assets/392b2f8d-20aa-4e25-961b-f077843552ff)
+
+This is quite odd considering I disabled Lumen lighting in the project settings. This was quite challenging to understand but after a couple lucky google searches I found a cvar that would solve this issue: `r.LumenDiffuseIndirect.Allow=0` What this does is completely force anything related to Lumen to be disabled. To elaborate, this cvar would be placed into the DefaultEngine.ini for your project under the [Script/Engine.RendererSettings] section. These changes improved framerates measurably **without** making any visual changes to the game at all. All the changes I made to this project can be seen here:
+![image](https://github.com/user-attachments/assets/96ddf158-b4fe-4e1e-9f67-2be51fcfb1dc)
+
+There was one glaring issue that remained. Being that when you sightjack the framerate effectively halved, this is because the game was still rendering the player camera while you are watching the enemy's vision. This problem was worsened because when the player is sightjacking an enemy they are still also in the sightjacking "preview" mode. Meaning when the enemy's walk cycle comes back to where they were initially sightjacked, the game will be rendering the scene **three** times!
+I didn't want to really tackle this just yet because this was just a prototype and I knew sightjacking was going to be reworked in the main project. 
+
+Looking at the new project, the problem did persist in a different way. The way sightjacking now works was you would scroll through frequencies like a radio and each enemy's view would be on a certain frequency that you would dial to. When viewing an enemy their camera would get set to a render target and be viewed on the screen. The problem was that once the player finished sightjacking the render target was still being previewed on the last enemy's camera offscreen, halving the framerate. So the way I fixed this was clearing the render target the moment the player stopped sightjacking with this code:
+![image](https://github.com/user-attachments/assets/5b904463-f377-470d-9d59-6fcfc176842c)
+ This solved the problem but introduced a new one. Now when the player begins sightjacking again, the camera view would be frozen until they re-dial into the correct frequency. I solved this by just telling the player class to process a scroll input when they begin sightjacking to immediately refresh the last viewed frequency. 
