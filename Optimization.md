@@ -48,3 +48,12 @@ When creating materials we also typically remove the [Specular](https://docs.unr
 
 ### [LODs](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/LODs)
 Due to the large amount of info written on LODs, I stored the information into a [subpage](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/LODs). 
+***
+### Real World Example [Project Zimbabwe Prototype & Project]
+A lot of the previous documentation was written post-mortem of me working on optimizing On Your Hands but this writing is being done during the development of Project Zimbabwe and my discoveries. Before I looked at the main project I explored the game jam prototype to create a base I could bounce off of. The very first thing I did was look at some of the project settings and made a couple adjustments. 
+![image](https://github.com/user-attachments/assets/ee3df168-1a58-43f5-82fa-f267ab5faef2)
+
+First off, Reflections. This is what they were set to by default. I know that we aren't going to be using any complicated reflections in our project so I set reflections to *None* and *Reflection Capture Resolution* to 0.
+Next, I went over some simple settings like disabling Motion Blur, Anti Aliasing, and TAA. I also disabled [Lumen](https://dev.epicgames.com/documentation/en-us/unreal-engine/lumen-global-illumination-and-reflections-in-unreal-engine) which is Unreal's advanced lighting solution utilizing Global Illumination. After that I went to the next major step which was packaging a Devlopment version of the prototype to benchmark and diagnose performance.
+
+![image](https://github.com/user-attachments/assets/e6622ba2-3f2c-47e7-88e2-76cf93fb3090)
