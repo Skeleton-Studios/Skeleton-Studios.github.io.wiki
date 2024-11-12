@@ -6,6 +6,10 @@ Unreal has a feature that will create LODs for you. A lot of the time this can g
 
 ![image](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/assets/90489575/f421800f-8212-49b1-9c7c-8c5f3c773636)
 
+With newer versions of Unreal, the editor now gives the user a lot more granular control of how the engine automatically generates LODs. Along with adjusting the screen size you can now choose if the engine should reduce the model's triangles or by it's vertices. Then the user can adjust the desired amount of triangles/vertices and a cap on that number. This makes it a lot easier for you to adjust a overtuned or broken model in the editor without needing to open up Blender or a dedicated modeling program just to achieve the desired affect. While it is not perfect, it is a welcome change that I have already taken advantage of with _Delta Perspective_. 
+
+![image](https://github.com/user-attachments/assets/22535b97-bab5-40ec-b343-2487a82debde)
+
 If the LODs that Unreal provides are not sufficient or destroy your mesh *it happens.* Then you might need to utilize the other option to create LODs, creating them manually and importing them into Unreal. The way I do this is open a copy of the desired mesh in Blender. *I am explaining this under the assumption you have experience using Blender.* For this example I will be using the "newtree" asset from *On Your Hands.* Once opened in Blender I will create a copy of the model respective to the amount of LODs I will be making, In this case I will make 4. To simplify things I will rename each copy the name of the model followed by LODx.
 
 ![image](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/assets/90489575/c1da7914-1115-4fc7-bece-bb151334072a)
