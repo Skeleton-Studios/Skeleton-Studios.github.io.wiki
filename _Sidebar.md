@@ -3,6 +3,7 @@
     * [Quick Reference Guide](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Quick-Reference-Guide)
     * [Writing Code](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Writing-Code)
 * [Optimization](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Optimization)
+    * [LODs](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/LODs)
 * [Skeleton Studios Start Plugin Documentation]()
     * [AI - State Machine Overview]()
         * [State Machine Base Class]()
