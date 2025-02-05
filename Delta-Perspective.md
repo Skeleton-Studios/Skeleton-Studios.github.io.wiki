@@ -1,3 +1,4 @@
+# Project Zimbabwe Prototype
 A lot of the previous documentation was written post-mortem of me working on optimizing On Your Hands but this writing is being done during the development of Project Zimbabwe and my discoveries. Before I looked at the main project I explored the game jam prototype to create a base I could bounce off of. The very first thing I did was look at some of the project settings and made a couple adjustments. 
 ![image](https://github.com/user-attachments/assets/ee3df168-1a58-43f5-82fa-f267ab5faef2)
 
