@@ -17,6 +17,8 @@ This is quite odd considering I disabled Lumen lighting in the project settings.
 There was one glaring issue that remained. Being that when you eyeshift the framerate effectively halved, this is because the game was still rendering the player camera while you are watching the enemy's vision. This problem was worsened because when the player is sightjacking an enemy they are still also in the eyeshifting "preview" mode. Meaning when the enemy's walk cycle comes back to where they were initially eyeshifting, the game will be rendering the scene **three** times!
 I didn't want to really tackle this just yet because this was just a prototype and I knew sightjacking was going to be reworked in the main project. 
 
+# Delta Perspective
+
 Looking at the new project, the problem did persist in a different way. The way eyeshifting now works was you would scroll through frequencies like a radio and each enemy's view would be on a certain frequency that you would dial to. When viewing an enemy their camera would get set to a render target and be viewed on the screen. The problem was that once the player finished eyeshifting the render target was still being previewed on the last enemy's camera offscreen, halving the framerate. So the way I fixed this was clearing the render target the moment the player stopped eyeshifting with this code:
 ![image](https://github.com/user-attachments/assets/5b904463-f377-470d-9d59-6fcfc176842c)
  This solved the problem but introduced a new one. Now when the player begins eyeshifting again, the camera view would be frozen until they re-dial into the correct frequency. I solved this by just telling the player class to process a scroll input when they begin eyeshifting to immediately refresh the last viewed frequency. 
