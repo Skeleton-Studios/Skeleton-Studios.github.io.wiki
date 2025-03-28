@@ -25,7 +25,7 @@ This class has three important variables. One will need to be set, while the oth
 
 ![image](https://github.com/user-attachments/assets/7d3add39-4a20-45f5-afa2-59caa376c759)
 
-The `StateTransitions` array is a list of every transition that exits this state and enters a new one. Essentially, the conditions in which this state will be exited. If you look back at your AI Web, this is every arrow that is pointing away from your current state box and into a new one. This defines what transitions get checked on the state machine. 
+The `StateTransitions` array is a list of every transition that exits this state and enters a new one. Essentially, the conditions in which this state will be exited. If you look back at your [AI Web](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/State-Machines), this is every arrow that is pointing away from your current state box and into a new one. This defines what transitions get checked on the state machine. 
 
 The `Controlled Pawn` and `AI Controller` variables are both helper variables that have stored the relevant information for whatever class this state is controlling. If you need to call a function on either the pawn or controller, utilize this variable and cast it to the expected class type, or use an interface call, etc. 
 
