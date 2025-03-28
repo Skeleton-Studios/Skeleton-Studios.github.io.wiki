@@ -5,6 +5,10 @@
         * [Behavior State Base Class](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Behavior-State-Base-Class)
         * [State Transition Base Class](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/State-Transition-Base-Class)
 
+* [Optimization](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Optimization)
+    * [LODs](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/LODs)
+    * [Project Zimbabwe/Delta Perspective](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Delta-Perspective)
+
 * [Unreal Programming Hub](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Unreal-Programming-Hub)
     * [Programming Fundamentals](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Programming-Fundamentals)
     * [Quick Reference Guide](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Quick-Reference-Guide)
@@ -15,8 +19,5 @@
     * [Using the Level Blueprint](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Using-the-Level-Blueprint)
     * [Understanding the Construction Script](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Understanding-the-Construction-Script)
     * [Interfaces, Casting; Blueprint-to-Blueprint Communication](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Interfaces-Casting-Blueprint-Communication)
+    * [Collision Channels](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Collision-Channels)
 
-* [Collision Channels](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Collision-Channels)
-* [Optimization](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Optimization)
-    * [LODs](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/LODs)
-    * [Project Zimbabwe/Delta Perspective](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Delta-Perspective)
