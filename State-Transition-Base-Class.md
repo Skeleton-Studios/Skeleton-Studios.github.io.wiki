@@ -8,7 +8,7 @@ Transitions don't typically have their event graph populated, and are instead ma
 
 ![image](https://github.com/user-attachments/assets/e0b0cfdd-cc2a-4d81-8038-78d64c1cf788)
 
-**CanTransitionBeTaken** Is a function that returns a boolean, and is called every frame. If the condition returned is true, the transition will be considered valid, and the state machine will exit its current state and enter the next state.
+**CanTransitionBeTaken** Is a function that returns a boolean, and is called every frame. If the condition returned is true, the transition will be considered valid, and the state machine will exit its current state and enter the next state. This is where you might want to write the code that decides whether a transition's event actually occurred. For example, a line of sight check between it and the player, that returns true if the player is at a certain angle and not behind a wall.
 
 **GetNextState** defines what that next state actually is. While most times you can simply populate the return value with the relevant state, this exists as a function for cases where you'd need to perform a check or some sort of other code to determine what that next state is. That way, a transition can conditionally exit to either one state or the other.
 
