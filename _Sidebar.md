@@ -5,7 +5,7 @@
 * [Optimization](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Optimization)
     * [LODs](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/LODs)
     * [Project Zimbabwe/Delta Perspective](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Delta-Perspective)
-* [Skeleton Studios Start Plugin Documentation]()
+* [Skeleton Studios Starter Plugin Documentation]()
     * [AI - State Machine Overview](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/State-Machines)
         * [State Machine Base Class]()
         * [Behavior State Base Class]()
