@@ -1,0 +1,35 @@
+## OVERVIEW
+
+The `BehaviorState_Base` is a class that defines the operation of the behavior state an AI can be in. It also includes a list of transitions that can move the AI out of that state and into another. 
+
+## EVENTS AND FUNCTIONS
+
+The Behavior State defines three different event calls that you will likely want to populate:
+
+![image](https://github.com/user-attachments/assets/d7f7b117-274d-4167-8cf4-8844739c5f1b)
+
+**On State Entered** informs what the AI does when the state is entered. For example, when the Utach enters its investigate state, its eye color changes, and it begins speaking its searching sound. This gets called once on state entry.
+
+**On State Update** is called on every frame, so long as that state is valid (none of its transitions have occurred). It can be thought of as the "Event Tick" for the behavior state.
+
+**On State Exit** is called on the first frame in which one of the state's transitions is evaluated to be true. This informs what the AI does upon leaving this state.
+
+In addition, you will also likely make use of the **Create AI Timer** function. This function works by supplying it a `Function Name`, a `Time`, and whether or not that timer is `Looping`. The `Function Name` should be exactly the same as a corresponding custom event; once the timer is fully depleted (or every time the timer is fully depleted, in cases where it loops), that custom event will be called. 
+
+Note that these timers exist independently of the Update function call and will not be controlled by it. If you want to directly control the timer's countdown, you may consider using the **Decrease Timer** function from the [Custom Functions](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Custom-Functions) instead. 
+
+
+## VARIABLES
+
+This class has three important variables. One will need to be set, while the other two are helpers to perform actions in your code:
+
+![image](https://github.com/user-attachments/assets/7d3add39-4a20-45f5-afa2-59caa376c759)
+
+The `StateTransitions` array is a list of every transition that exits this state and enters a new one. Essentially, the conditions in which this state will be exited. If you look back at your AI Web, this is every arrow that is pointing away from your current state box and into a new one. This defines what transitions get checked on the state machine. 
+
+The `Controlled Pawn` and `AIController` variables are both helper variables that have stored the relevant information for whatever class this state is controlling. If you need to call a function on either the pawn or controller, utilize this variable and cast it to the expected class type, or use an interface call, etc. 
+
+
+
+
+
