@@ -14,7 +14,7 @@ The Behavior State defines three different event calls that you will likely want
 
 **On State Exit** is called on the first frame in which one of the state's transitions is evaluated to be true. This informs what the AI does upon leaving this state.
 
-In addition, you will also likely make use of the **Create AI Timer** function. This function works by supplying it a `Function Name`, a `Time`, and whether or not that timer is `Looping`. The `Function Name` should be exactly the same as a corresponding custom event; once the timer is fully depleted (or every time the timer is fully depleted, in cases where it loops), that custom event will be called. 
+In addition, you will also likely make use of the **Create AI Timer** function. This function works by supplying it a `Function Name`, a `Time`, and whether or not that timer is `Looping`. The `Function Name` should be exactly the same as a corresponding custom event that you also create; once the timer is fully depleted (or every time the timer is fully depleted, in cases where it loops), that custom event will be called. 
 
 Note that these timers exist independently of the Update function call and will not be controlled by it. If you want to directly control the timer's countdown, you may consider using the **Decrease Timer** function from the [Custom Functions](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Custom-Functions) instead. 
 
