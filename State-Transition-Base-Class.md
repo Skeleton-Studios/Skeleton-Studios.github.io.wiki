@@ -12,7 +12,7 @@ Transitions don't typically have their event graph populated, and are instead ma
 
 **GetNextState** defines what that next state actually is. While most times you can simply populate the return value with the relevant state, this exists as a function for cases where you'd need to perform a check or some sort of other code to determine what that next state is. That way, a transition can conditionally exit to either one state or the other.
 
-In addition, this code is guaranteed to run prior to exiting the current state. If a transition is used on multiple states, this effectively guarantees that whatever happens in this function will always happen when either of those states are exited. This avoids having to duplicate the code and place it on both of those state's **OnStateExit** event call.
+In addition, this code is guaranteed to run prior to exiting the current state. If a transition is used on multiple states, this effectively guarantees that whatever happens in this function will always happen when any of those states are exited. This avoids having to duplicate the code and place it on all of those states' **OnStateExit** event call.
 
 ## VARIABLES
 
