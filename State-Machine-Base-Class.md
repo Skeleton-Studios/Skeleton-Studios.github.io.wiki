@@ -2,6 +2,18 @@
 
 The `StateMachine_Base` is an AI controller that automatically integrates the State Machine code. You will want to extend this class when creating a new AI, using it as the basis for that AI's controller. (For Delta Perspective, you will instead want to extend the `DeltaP_Controller_Base` class.) 
 
+## EVENTS AND FUNCTIONS
+
+The State Machine contains two event calls that might be useful outside its own private context. 
+
+![image](https://github.com/user-attachments/assets/37fe7ae3-a809-4c16-87d6-402b2a76c459)
+
+**On Lobotomy** Is an event call that can enable or disable AI execution. The parameter `Allow AI Execution` decides exactly that, whether to turn on or off the state machine. This function contains code to pause/unpause any active timers on the current behavior state class (depending on if we want to stop or start execution, respectively). If there is no 'current' behavior state class (for example, if AI Execution is immediately halted), the event instead attempts to spin up the initial state when execution is enabled.
+
+**Force State** attempts to force the AI into the state supplied in the event call. It currently does not have a handle for if this state is invalid, so use it with caution; this class should only ever be used in a debug context, or in limited, highly-tested scripting instances. 
+
+
+
 ## VARIABLES
 
 This class has three variables that can be populated, two optional and one required:
@@ -14,15 +26,6 @@ This class has three variables that can be populated, two optional and one requi
 
 Lastly is `InitialState`, which is the state your AI starts in. Unlike the other two, this field *must* be populated for the State Machine to operate properly. This state (and its transitions) will help decide what the State Machine chooses to do on each frame.
 
-## EVENTS AND FUNCTIONS
-
-The State Machine contains two event calls that might be useful outside its own private context. 
-
-![image](https://github.com/user-attachments/assets/37fe7ae3-a809-4c16-87d6-402b2a76c459)
-
-**On Lobotomy** Is an event call that can enable or disable AI execution. The parameter `Allow AI Execution` decides exactly that, whether to turn on or off the state machine. This function contains code to pause/unpause any active timers on the current behavior state class (depending on if we want to stop or start execution, respectively). If there is no 'current' behavior state class (for example, if AI Execution is immediately halted), the event instead attempts to spin up the initial state when execution is enabled.
-
-**Force State** attempts to force the AI into the state supplied in the event call. It currently does not have a handle for if this state is invalid, so use it with caution; this class should only ever be used in a debug context, or in limited, highly-tested scripting instances. 
 
 ## HOW IT WORKS
 
