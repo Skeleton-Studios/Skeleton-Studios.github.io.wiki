@@ -2,6 +2,7 @@
 * [Skeleton Studios Starter Plugin Documentation](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Skeleton-Studios-Starter-Plugin)
     * [AI - State Machine Overview](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/State-Machines)
         * [State Machine Base Class](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/State-Machine-Base-Class)
+            * [State Machine Definition](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/State-Machine-Definition)
         * [Behavior State Base Class](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Behavior-State-Base-Class)
         * [State Transition Base Class](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/State-Transition-Base-Class)
 
