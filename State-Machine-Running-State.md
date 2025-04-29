@@ -1,0 +1,5 @@
+This is an internal class used by the [State Machine Base Class](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/State-Machine-Base-Class) to hold all information it needs to execute a specific [State Machine Definition](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/State-Machine-Definition).
+
+![image](https://github.com/user-attachments/assets/4c9a9843-9b4b-42fe-830a-bd3404dc13af)
+
+The [State Machine Base Class](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/State-Machine-Base-Class) contains a stack of these instances that is manipulated by the `Force State Machine`, `Force State Machine By Name`, and `Pop Current State Machine` events. See the [State Machine Base Class](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/State-Machine-Base-Class) page for more information on how this works.
