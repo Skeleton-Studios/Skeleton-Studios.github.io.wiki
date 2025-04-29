@@ -3,6 +3,7 @@
     * [AI - State Machine Overview](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/State-Machines)
         * [State Machine Base Class](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/State-Machine-Base-Class)
             * [State Machine Definition](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/State-Machine-Definition)
+            * [State Machine Running State](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/State-Machine-Running-State)
         * [Behavior State Base Class](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Behavior-State-Base-Class)
         * [State Transition Base Class](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/State-Transition-Base-Class)
 
