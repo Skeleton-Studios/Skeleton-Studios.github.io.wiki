@@ -1,8 +1,8 @@
-## OVERVIEW
+# OVERVIEW
 
 The `StateTransition_Base` is a class that defines the conditions that move an AI into a new state.
 
-## EVENTS AND FUNCTIONS
+# EVENTS AND FUNCTIONS
 
 Transitions don't typically have their event graph populated, and are instead mainly controlled by three functions:
 
@@ -21,7 +21,7 @@ Note that if **GetNextStateMachineDefinitionName** is defined and returns a non-
 ## **GetNextStateMachineDefinitionName**
 If defined will, instead of transitioning to the state specified by **GetNextState**, search for a [State Machine Definition](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/State-Machine-Definition) defined on the [State Machine Base Class](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/State-Transition-Base-Class) that matches the string name you return from this function, and push it onto the state machine running state stack.
 
-## VARIABLES
+# VARIABLES
 
 ![image](https://github.com/user-attachments/assets/b0214f51-3a19-4521-89c8-c319784d4210)
 
