@@ -1,23 +1,29 @@
-## OVERVIEW
+# OVERVIEW
 
 The `BehaviorState_Base` is a class that defines the operation of the behavior state an AI can be in. It also includes a list of transitions that can move the AI out of that state and into another. 
 
-## EVENTS AND FUNCTIONS
+# EVENTS AND FUNCTIONS
 
 The Behavior State defines five different event calls that you can populate:
 
 ![image](https://github.com/user-attachments/assets/09619fb1-6040-4088-a12a-b1956d89c154)
 
-**On State Entered** informs what the AI does when the state is entered. For example, when the Utach enters its investigate state, its eye color changes, and it begins speaking its searching sound. This gets called once on state entry.
+## On State Entered
+Informs what the AI does when the state is entered. For example, when the Utach enters its investigate state, its eye color changes, and it begins speaking its searching sound. This gets called once on state entry.
 
-**On State Update** is called on every frame, so long as that state is valid (none of its transitions have occurred). It can be thought of as the "Event Tick" for the behavior state.
+## On State Update
+Called on every frame, so long as that state is valid (none of its transitions have occurred). It can be thought of as the "Event Tick" for the behavior state.
 
-**On State Exit** is called on the first frame in which one of the state's transitions is evaluated to be true. This informs what the AI does upon leaving this state.
+## On State Exit
+Called on the first frame in which one of the state's transitions is evaluated to be true. This informs what the AI does upon leaving this state.
 
-**On State Paused** is called whenever the state is about to be paused, but will have its execution resumed later. This allows you to pause things or save off some state that you can use later when resuming. 
+## On State Paused
+Called whenever the state is about to be paused, but will have its execution resumed later. This allows you to pause things or save off some state that you can use later when resuming. 
 
-**On State Unpaused** is called whenever the state is resumed after being paused. You can unpause things here.
+## On State Unpaused
+Called whenever the state is resumed after being paused. You can unpause things here.
 
+## Timer handling for Pause and Unpause
 ***Note that timers are automatically paused and unpaused if they are created with Create AI Timer.***
 
 In addition, you will also likely make use of the **Create AI Timer** function. This function works by supplying it a `Function Name`, a `Time`, and whether or not that timer is `Looping`. The `Function Name` should be exactly the same as a corresponding custom event that you also create; once the timer is fully depleted (or every time the timer is fully depleted, in cases where it loops), that custom event will be called. 
@@ -25,7 +31,7 @@ In addition, you will also likely make use of the **Create AI Timer** function. 
 Note that these timers exist independently of the Update function call and will not be controlled by it. If you want to directly control the timer's countdown, you may consider using the **Decrease Timer** function from the [Custom Functions](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Custom-Functions) instead. 
 
 
-## VARIABLES
+# VARIABLES
 
 This class has three important variables. One will need to be set, while the other two are helpers to perform actions in your code:
 
