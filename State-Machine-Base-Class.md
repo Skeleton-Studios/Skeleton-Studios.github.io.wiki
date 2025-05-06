@@ -43,8 +43,25 @@ A different example, from the Utach:
 This defines two state machine definitions, one called "Base" and another called "Alert". The Utach will start executing the Base definition first. It can transition to executing the "Alert" definition by a call to **Force State Machine By Name** with "Alert" as the parameter. This alert definition is used to handle different behavior for an "Alert" Utach.
 
 ## `Lifecycle`
-Holds a [State Machine Lifecycle](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/State-Machine-Lifecycle-Base-Class) class that will be created when the AI starts. This class has functions that will get called when various state machine events occurr.
+Holds a [State Machine Lifecycle](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/State-Machine-Lifecycle-Base-Class) class that will be created when the AI starts. This class has functions that will get called when various state machine events occur.
 
 # HOW IT WORKS
 
+## States
 The state machine starts by at first calling **On State Entered** on the state supplied by the `InitialState` variable. (You can learn more about this on the [Behavior State Base Class](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Behavior-State-Base-Class) page.) Then, on each frame, it evaluates all the transitions that are linked to that state (and any global transitions). If any of those transitions can be taken, it calls the **On State Exit** function on the current state, updates the current state to the one that transition points to, and then calls **On State Entered** on the newly entered state. If none of the transitions can be taken, it instead calls **On State Updated** on the current state. This way, the machine on each frame either moves between states, or iterates a currently active one. 
+
+## State machine stack
+To allow for more complex AI behavior, the state machine class is designed to be able to execute multiple different state machines for any given AI. 
+The two classes that allow for this are
+- [State Machine Running State](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/State-Machine-Running-State) - which contains data that represents a running state machine.
+- [State Machine Definition](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/State-Machine-Definition) - which contains a definition of all of the states and transitions that make up a state machine.
+
+Swapping between the execution of different state machines is handled by the way of a stack, which is stored in the `RunningStateStack` variable. The top element of the stack is the current [State Machine Running State](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/State-Machine-Running-State) that is actively being executed by the state machine, and other running states below the top are paused.
+
+New running states can be pushed to the stack by way of the **Force State Machine** or **Force State Machine By Name** events. Both of these events will pause the current [State Machine Running State](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/State-Machine-Running-State), construct a new one from the provided [State Machine Definition](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/State-Machine-Definition), which will either be provided directly in the case of **Force State Machine** or searched for in the AI's `State Machine Definitions` if using **Force State Machine By Name**, then push the newly constructed running state onto the top of the `RunningStateStack`.
+
+The current running state, that is the state at the top of the `RunningStateStack`, can be popped from the top of the stack once it's done executing. This is done by the **Pop Current State Machine** event. This will exit the running state then remove it from the top of the stack, then the previous running state that is now at the top of the stack will be resumed, and execution of that running state will continue from the state that it was paused in.
+
+TODO: this needs a diagram
+
+This design allows you to define several different state machines for an AI, and swap between them to achieve different behaviors at different times. An example of this is the Alert system, where AIs temporarily enter an Alert state machine while alerted, before returning to their previous state once the alert ends.
