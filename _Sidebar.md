@@ -7,6 +7,7 @@
             * [State Machine Lifecycle Base Class](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/State-Machine-Lifecycle-Base-Class)
         * [Behavior State Base Class](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Behavior-State-Base-Class)
         * [State Transition Base Class](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/State-Transition-Base-Class)
+        * [Alert Manager Class](http://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/AlertManager)
 
 * [Optimization](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Optimization)
     * [LODs](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/LODs)
