@@ -2,6 +2,10 @@
 
 The `StateMachine_Base` is an AI controller that automatically integrates the State Machine code. You will want to extend this class when creating a new AI, using it as the basis for that AI's controller. (For Delta Perspective, you will instead want to extend the `DeltaP_Controller_Base` class.) 
 
+This diagram is an overview of how the state machine works
+
+![Untitled Diagram drawio](https://github.com/user-attachments/assets/0a0a9b35-828f-4582-9702-472e80def00b)
+
 # EVENTS AND FUNCTIONS
 
 The State Machine contains a number of event calls that might be useful outside its own private context. 
