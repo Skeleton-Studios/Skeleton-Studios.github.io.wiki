@@ -11,7 +11,7 @@
 
 * [Optimization](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Optimization)
     * [LODs](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/LODs)
-    * [Project Zimbabwe/Delta Perspective](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Delta-Perspective)
+    * [Project Zimbabwe/Delta Perspective](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Delta-Perspective/1119d739bfede04c4f079cd7f137554b548c69ad)
 
 * [Unreal Programming Hub](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Unreal-Programming-Hub)
     * [Programming Fundamentals](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Programming-Fundamentals)
