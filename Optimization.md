@@ -49,4 +49,4 @@ When creating materials we also typically remove the [Specular](https://docs.unr
 ### [LODs](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/LODs)
 Due to the large amount of info written on LODs, I stored the information into a [subpage](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/LODs). 
 ***
-### Real World Example [Project Zimbabwe Prototype & Project[https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Delta-Perspective-Optimization] 
+### Real World Example [Project Zimbabwe Prototype & Project](https://github.com/Skeleton-Studios/Skeleton-Studios.github.io/wiki/Delta-Perspective-Optimization)
